@@ -5,7 +5,7 @@ Author: Pieter Joran van Hemmen. Supervisor: Fred Blain.
 ## Contents
 | File | Content |
 |---|---|
-| `Code_Counterfactual.ipynb` | Full analysis: data, models, DiCE counterfactuals, rubric scores, Wilcoxon tests, figures, extra calculations |
+| `Code_Counterfactual_Final.ipynb` | Full analysis: data, models, DiCE counterfactuals, rubric scores, Wilcoxon tests, figures, extra calculations |
 | `requirements_used.txt` | Package versions used in the final run |
 | `adult/` | UCI Adult data (`adult.data`, `adult.test`) |
 | `Thesis run/cfs.pkl` | Counterfactuals of the final run (11 November 2026) |
